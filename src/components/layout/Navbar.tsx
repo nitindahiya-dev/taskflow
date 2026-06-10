@@ -17,9 +17,8 @@ export default function Navbar() {
         <Button variant="secondary" onClick={toggleSidebar}>
           Toggle Sidebar
         </Button>
-        <Button onClick={toggleTheme}>
-          Theme: {theme}
-        </Button>
+
+        <Button onClick={toggleTheme}>Theme: {theme}</Button>
       </div>
     </header>
   );
