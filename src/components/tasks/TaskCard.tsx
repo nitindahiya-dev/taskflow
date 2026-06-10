@@ -2,6 +2,7 @@
 
 import { Task } from '../../types/task';
 import Button from '../ui/Button';
+import Link from 'next/link';
 
 type Props = {
   task: Task;
@@ -12,7 +13,11 @@ type Props = {
 export default function TaskCard({ task, onDelete, onToggle }: Props) {
   return (
     <div className="rounded-2xl border border-neutral-200 p-4 shadow-sm">
-      <h3 className="font-bold">{task.title}</h3>
+      <Link href={`/tasks/${task.id}`}>
+        <h3 className="font-bold cursor-pointer">
+          {task.title}
+        </h3>
+      </Link>
 
       <p className="mt-1 text-sm text-neutral-600">{task.description}</p>
 
